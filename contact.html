@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Habreal Electromechanical provides professional HVAC, plumbing and electrical engineering solutions.">
+  <title>Habreal Electromechanical | Engineering Solutions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#home" class="logo" aria-label="Habreal Electromechanical home">
+        <span class="logo-mark">H</span>
+        <span>
+          <strong>HABREAL</strong>
+          <small>ELECTROMECHANICAL</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a class="active" href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a class="nav-cta" href="#contact">Request a Quote</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Engineering excellence delivered</p>
+        <h1>Smarter systems.<br><span>Stronger results.</span></h1>
+        <p class="hero-text">Integrated HVAC, plumbing and electrical solutions engineered for dependable performance and lasting value.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="button button-primary">Start a Project</a>
+          <a href="#projects" class="button button-ghost">View Our Work</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="Company highlights">
+        <div><strong>3</strong><span>Core disciplines</span></div>
+        <div><strong>100%</strong><span>Quality focused</span></div>
+        <div><strong>1</strong><span>Integrated partner</span></div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark">What we do</p>
+          <h2>Complete engineering solutions</h2>
+        </div>
+        <p>From planning to installation, we provide practical expertise and reliable systems tailored to each project.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="service-number">01</span>
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2v20M12 2l-4 4M12 2l4 4M12 22l-4-4M12 22l4-4M2 12h20M2 12l4-4M2 12l4 4M22 12l-4-4M22 12l-4 4"/></svg>
+          </div>
+          <h3>HVAC Systems</h3>
+          <p>Efficient heating, ventilation and air conditioning systems designed for comfort and operational performance.</p>
+          <a href="#contact" aria-label="Discuss an HVAC project">Discuss a project <span>→</span></a>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">02</span>
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2v6M8 8h8v3a4 4 0 0 1-8 0V8ZM12 15v7M8 22h8"/></svg>
+          </div>
+          <h3>Plumbing</h3>
+          <p>Well-designed water supply and drainage installations focused on safety, efficiency and long-term reliability.</p>
+          <a href="#contact" aria-label="Discuss a plumbing project">Discuss a project <span>→</span></a>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">03</span>
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+          </div>
+          <h3>Electrical Work</h3>
+          <p>Professional electrical installations and infrastructure built to meet demanding technical requirements.</p>
+          <a href="#contact" aria-label="Discuss an electrical project">Discuss a project <span>→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark">Selected work</p>
+          <h2>Built with precision</h2>
+        </div>
+        <div class="filter-buttons" aria-label="Project filters">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="hvac">HVAC</button>
+          <button class="filter-btn" type="button" data-filter="plumbing">Plumbing</button>
+          <button class="filter-btn" type="button" data-filter="electrical">Electrical</button>
+        </div>
+      </div>
+
+      <div class="project-gallery">
+        <article class="project-card" data-category="hvac">
+          <img src="photo_2026-11-27_20-59-25.jpg" alt="Commercial HVAC system installation" loading="lazy">
+          <button class="project-view" type="button" aria-label="View Air System Installation photo">View photo</button>
+          <div class="project-caption"><span>HVAC</span><h3>Air System Installation</h3></div>
+        </article>
+        <article class="project-card" data-category="plumbing">
+          <img src="photo_2026-12-05_19-20-23.jpg" alt="Green plumbing pipe network installation" loading="lazy">
+          <button class="project-view" type="button" aria-label="View Utility Infrastructure photo">View photo</button>
+          <div class="project-caption"><span>Plumbing</span><h3>Utility Infrastructure</h3></div>
+        </article>
+        <article class="project-card" data-category="electrical">
+          <img src="20220428_093517.jpg" alt="Electrical distribution panel installation" loading="lazy">
+          <button class="project-view" type="button" aria-label="View Power Distribution photo">View photo</button>
+          <div class="project-caption"><span>Electrical</span><h3>Power Distribution</h3></div>
+        </article>
+        <article class="project-card" data-category="hvac">
+          <img src="photo_2026-12-05_19-21-27.jpg" alt="Mechanical room with pipework and equipment" loading="lazy">
+          <button class="project-view" type="button" aria-label="View Ductwork Systems photo">View photo</button>
+          <div class="project-caption"><span>HVAC</span><h3>Ductwork Systems</h3></div>
+        </article>
+        <article class="project-card" data-category="plumbing">
+          <img src="photo_2026-12-05_19-20-15.jpg" alt="Plumbing distribution lines during construction" loading="lazy">
+          <button class="project-view" type="button" aria-label="View Plumbing Pipework photo">View photo</button>
+          <div class="project-caption"><span>Plumbing</span><h3>Plumbing Pipework</h3></div>
+        </article>
+        <article class="project-card" data-category="hvac">
+          <img src="photo_2026-12-05_19-20-09.jpg" alt="Mechanical system installation work" loading="lazy">
+          <button class="project-view" type="button" aria-label="View Mechanical Services photo">View photo</button>
+          <div class="project-caption"><span>HVAC</span><h3>Mechanical Services</h3></div>
+        </article>
+        <article class="project-card" data-category="electrical">
+          <img src="20220428_093708.jpg" alt="Electrical panel and switchgear work" loading="lazy">
+          <button class="project-view" type="button" aria-label="View Electrical Panel photo">View photo</button>
+          <div class="project-caption"><span>Electrical</span><h3>Electrical Panel</h3></div>
+        </article>
+        <article class="project-card" data-category="plumbing">
+          <img src="photo_2026-12-05_19-21-34.jpg" alt="Installed pipe network and pumps" loading="lazy">
+          <button class="project-view" type="button" aria-label="View Pump and Pipe Installation photo">View photo</button>
+          <div class="project-caption"><span>Plumbing</span><h3>Pump &amp; Pipe Installation</h3></div>
+        </article>
+        <article class="project-card" data-category="electrical">
+          <img src="3 WAY FCU.png" alt="Three-way fan coil unit equipment detail" loading="lazy">
+          <button class="project-view" type="button" aria-label="View Fan Coil Unit photo">View photo</button>
+          <div class="project-caption"><span>Electrical</span><h3>Fan Coil Unit</h3></div>
+        </article>
+      </div>
+
+      <dialog class="gallery-lightbox" id="galleryLightbox" aria-label="Project photo viewer">
+        <button class="lightbox-close" type="button" aria-label="Close photo viewer">×</button>
+        <img id="lightboxImage" src="" alt="">
+        <p id="lightboxCaption"></p>
+      </dialog>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-intro">
+        <p class="eyebrow">Let's work together</p>
+        <h2>Have a project in mind?</h2>
+        <p>Tell us what you need to build. Our team will review your request and help you take the next step.</p>
+
+        <div class="contact-details">
+          <div>
+            <span class="detail-icon" aria-hidden="true">✦</span>
+            <p><small>Expert support</small><strong>Project consultation</strong></p>
+          </div>
+          <div>
+            <span class="detail-icon" aria-hidden="true">✓</span>
+            <p><small>Our commitment</small><strong>Quality and reliability</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <label>Full name
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </label>
+          <label>Phone number
+            <input type="tel" id="phone" name="phone" placeholder="+1 234 567 890" required>
+          </label>
+        </div>
+        <label>Email address
+          <input type="email" id="email" name="email" placeholder="you@company.com" required>
+        </label>
+        <div class="form-row">
+          <label>Select service
+            <select id="service" name="service" required>
+              <option value="">Choose a service</option>
+              <option value="HVAC">HVAC Installation</option>
+              <option value="Plumbing">Plumbing</option>
+              <option value="Electrical">Electrical Work</option>
+              <option value="Multiple">Multiple Services</option>
+            </select>
+          </label>
+          <label>Project address
+            <input type="text" id="address" name="address" placeholder="City, location" required>
+          </label>
+        </div>
+        <label>Project details
+          <textarea id="message" name="message" placeholder="Tell us about the scope, timeline and any key requirements..." required></textarea>
+        </label>
+        <button type="submit" class="button button-primary form-submit">Send Project Request <span>→</span></button>
+        <p id="result" class="form-result" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+        <p>© 2026 Habreal Engineering</p>
+        <p>Addis Ababa, Ethiopia</p>
+
+</body>
+</html>
+    <a href="#home" class="footer-logo">
+      <span class="logo-mark">H</span>
+      <span><strong>HABREAL</strong><small>ELECTROMECHANICAL</small></span>
+    </a>
+    <p>Integrated engineering solutions for better spaces.</p>
+    <p class="copyright">© <span id="year"></span> Habreal Electromechanical</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
